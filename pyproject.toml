@@ -1,0 +1,10 @@
+[project]
+name = "auto-aat-momu"
+version = "0.1.0"
+description = "Extract AAT links from MoMu thesaurus URLs"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "requests>=2.32.5",
+]
